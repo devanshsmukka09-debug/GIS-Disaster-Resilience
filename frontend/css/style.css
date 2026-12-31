@@ -1,0 +1,100 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef3f8;
+}
+
+header {
+    background: #12345a;
+    color: white;
+    padding: 22px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    font-size: 30px;
+}
+
+header p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr);
+    gap: 18px;
+    padding: 18px;
+}
+
+.panel, .map-panel {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #00000012;
+}
+
+.panel h2 {
+    color: #12345a;
+}
+
+label {
+    display: block;
+    margin: 20px 0 8px;
+}
+
+select, button {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    background: #1677d2;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background: #105ca5;
+}
+
+#map {
+    width: 100%;
+    height: 650px;
+    min-height: 500px;
+    border-radius: 8px;
+    background: #dce8ed;
+}
+
+#status, #routeInfo {
+    margin-top: 18px;
+    padding: 12px;
+    background: #eef5fb;
+    border-radius: 6px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+#routeInfo:empty {
+    display: none;
+}
+
+@media(max-width: 800px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    #map {
+        height: 500px;
+    }
+}

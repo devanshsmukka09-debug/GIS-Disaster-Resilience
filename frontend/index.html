@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GIS Disaster Resilience - India</title>
+
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>GIS Disaster Resilience</h1>
+    <p>Emergency Route and Disaster Management System - India</p>
+</header>
+
+<main class="container">
+
+    <section class="panel">
+
+        <h2>Emergency Route Planner</h2>
+
+        <label for="citySelect">Select City:</label>
+
+        <select id="citySelect">
+            <option value="kalaburagi">Kalaburagi</option>
+            <option value="mumbai">Mumbai</option>
+            <option value="hyderabad">Hyderabad</option>
+            <option value="chennai">Chennai</option>
+            <option value="delhi">Delhi</option>
+            <option value="kolkata">Kolkata</option>
+        </select>
+
+        <label for="selection">Select location type:</label>
+
+        <select id="selection">
+            <option value="start">Select Starting Location</option>
+            <option value="end">Select Destination</option>
+        </select>
+
+        <button id="routeBtn">Find Shortest Route</button>
+
+        <button id="facilityBtn">
+            Show Hospitals and Facilities
+        </button>
+
+        <button id="clearBtn">Clear Route</button>
+
+        <div id="status">
+            Select a city and click the map to choose locations.
+        </div>
+
+        <div id="routeInfo"></div>
+
+    </section>
+
+    <section class="map-panel">
+        <div id="map">Map is loading...</div>
+    </section>
+
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
